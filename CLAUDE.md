@@ -31,15 +31,27 @@ Not for: strict time-blocking productivity users, people with very few open loop
 - Local persistence only for MVP — no backend. Use `AsyncStorage` or `react-native-mmkv`
 - Auth is mocked locally (no real backend call) for MVP
 
-## Design tokens
+## Design tokens (confirmed exact values)
 
-- Background: soft lavender-white, `#F5F0F5`–`#F5F5F5`
+- Colors: `#F5F5F5` (background), `#FFFFFF` (white), `#000000` (black). No separate gray — every muted/secondary element (placeholder text, deadline value, drift reason tags, secondary subtext, decorative dots) is **black at 50% opacity**, not a distinct hex.
 - Borders: solid black, 1–2px, fully rounded pill shapes on buttons/inputs
-- Primary action: solid black pill button, white bold text
-- Headings: bold condensed/compressed display typeface, all caps ("ON YOUR RADAR", "NEW ITEM", "WELCOME")
-- Body text: rounded sans-serif, regular weight
-- Priority accent: HIGH = solid black fill, MEDIUM/LOW = outline only, on the segmented control
-- Small circular avatar/logo mark top-left on every screen; a solid gray circle floats as a secondary decorative dot on several screens
+- Primary action: solid black pill button, white Haskoy Bold text
+- Headings ("ZYRA", "WELCOME", "ON YOUR RADAR", "NEW ITEM", "CREATE YOUR ACCOUNT", "APPLY FOR DESIGN INTERNSHIP"): **Bebas Neue** (condensed display font), all caps
+- Labels and emphasized text ("Attention Level", "Deadline", "Activity", segmented control text, button labels): **Haskoy Bold**, occasionally **Haskoy ExtraBold** for extra emphasis
+- Regular body text (tagline, input placeholders, deadline date value, drift history lines): **Haskoy Regular**
+- Priority accent: HIGH segment = solid black fill with white text; unselected LOW/MEDIUM segments = white fill, black outline, black text (no gray fill)
+- Note: the ring icon and the floating gray circle seen in the prototype walkthrough recording are screen-recording artifacts (AssistiveTouch icon + tap indicator), not real UI elements — do not build them.
+
+### Font files
+
+Bebas Neue is on Google Fonts (`@expo-google-fonts/bebas-neue` works via `npx expo install`). Haskoy is not — you have local files:
+
+- `BebasNeue-Regular.otf` (or use the Google Fonts package instead)
+- `Haskoy-Bold.otf`
+- `Haskoy-ExtraBold.otf`
+- `Haskoy-Regular.otf` (get this one too — regular body text needs it)
+
+Place all local `.otf` files in `assets/fonts/` in the project root, then load them with `expo-font`'s `useFonts` hook in the root layout before rendering the app.
 
 ## Screens (from the Figma prototype)
 

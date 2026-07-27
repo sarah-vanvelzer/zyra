@@ -1,8 +1,8 @@
 # Zyra
 
 A task/priority app that scores what needs your attention using a weighted 
-algorithm combining deadline proximity, feedback, and neglect — with a 
-radar-style UI visualizing priority in real time.
+algorithm combining deadline proximity, feedback, and neglect. It uses a 
+radar-style UI to visualize priority in real time.
 
 **Status:** In active development
 

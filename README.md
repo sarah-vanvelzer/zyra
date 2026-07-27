@@ -8,9 +8,9 @@ radar-style UI to visualize priority in real time.
 
 ## Screenshots
 <p align="center">
-  <img src="assets/screenshots/radar.png" width="250">
-  <img src="assets/screenshots/item.png" width="250">
-  <img src="assets/screenshots/add.png" width="250">
+  <img src="ZyraApp/assets/screenshots/radar.png" width="250">
+  <img src="ZyraApp/assets/screenshots/item.png" width="250">
+  <img src="ZyraApp/assets/screenshots/add.png" width="250">
 </p>
 
 ## Features (so far)

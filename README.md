@@ -7,10 +7,11 @@ radar-style UI visualizing priority in real time.
 **Status:** In active development
 
 ## Screenshots
-
-![Radar view](assets/screenshots/radar.png)
-![Add item](assets/screenshots/add.png)
-![Item view](assets/screenshots/item.png)
+<p align="center">
+  <img src="assets/screenshots/radar.png" width="250">
+  <img src="assets/screenshots/add.png" width="250">
+  <img src="assets/screenshots/item.png" width="250">
+</p>
 
 ## Features (so far)
 - Weighted priority scoring algorithm
